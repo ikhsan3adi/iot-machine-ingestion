@@ -1,0 +1,21 @@
+{
+  "M001": {
+    "modbus_tcp": {
+      "host": "127.0.0.1",
+      "port": 5020,
+      "unit_id": 1,
+      "register": 0,
+      "scale": 100
+    },
+    "modbus_rtu": {
+      "path": "/tmp/ttyV1",
+      "baud_rate": 9600,
+      "unit_id": 1,
+      "register": 0,
+      "scale": 100
+    },
+    "mqtt": {
+      "topic": "factory/kinco/M001/telemetry"
+    }
+  }
+}
